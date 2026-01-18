@@ -1,0 +1,70 @@
+:root {
+  --orange-color: #f9c06a;
+  --brown-color: #603809;
+  --grey-color: #707070;
+  --orange-color-2: #ffeed8;
+  --cream-color: #fff9f1;
+  --brown-color-2: #442808;
+}
+
+.background {
+  background: url(../img/coffee_image.jpg) center/cover no-repeat;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.box {
+  width: 500px;
+  background-color: white;
+  opacity: 90%;
+  padding: 50px;
+}
+.box h1,
+.box label,
+.box .form-text {
+  color: var(--brown-color);
+}
+.box .btn-primary {
+  background-color: var(--orange-color);
+  width: 100%;
+  border: 1px solid black;
+  padding: 15px;
+  border-radius: 20px;
+}
+
+/* .divide::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform: translateY(-50%);
+  border-top: 1px solid #757575;
+  width: 100%;
+} */
+.divide::after {
+  content: "OR";
+  position: absolute;
+  transform: translate(-50%, 30%);
+  width: 150px;
+  left: 55%;
+  color: #757575;
+}
+.btn-container {
+  margin-top: 40px;
+  margin-bottom: 20px;
+  gap: 15px;
+}
+.btn-social img {
+  width: 24px;
+  height: 24px;
+}
+.btn-social {
+  border: none;
+  background-color: white;
+  cursor: pointer;
+}
+.announce a {
+  color: var(--orange-color);
+  text-decoration: none;
+}
